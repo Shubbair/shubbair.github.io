@@ -10,21 +10,22 @@
 
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #F5F4EA;
-            color: #20231D;
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 48%, #cbd0d8 100%);
+            background-attachment: fixed;
+            color: #1f2937;
             line-height: 1.6;
         }
 
         :root {
-            --bg: #F5F4EA;
-            --card: #F8F7F0;
-            --text: #20231D;
-            --text-secondary: #62665D;
-            --text-muted: #70736A;
-            --accent: #3F5138;
-            --accent-dark: #293528;
-            --border: #D5D5C7;
-            --border-hover: #3F5138;
+            --bg: #f3f4f6;
+            --card: rgba(255, 255, 255, 0.76);
+            --text: #1f2937;
+            --text-secondary: #4b5563;
+            --text-muted: #6b7280;
+            --accent: #374151;
+            --accent-dark: #1f2937;
+            --border: rgba(107, 114, 128, 0.28);
+            --border-hover: #6b7280;
             --radius-card: 16px;
             --radius-button: 10px;
             --transition-fast: 0.2s ease;
@@ -135,15 +136,22 @@
 
         .project-card {
             background-color: var(--card);
+            backdrop-filter: blur(12px);
             border: 1px solid var(--border);
             border-radius: var(--radius-card);
             transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
         }
 
         .project-card:hover {
-            background-color: #FAF9F3;
+            background-color: rgba(255, 255, 255, 0.92);
             border-color: var(--border-hover);
             transform: translateY(-2px);
+        }
+
+        .project-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
         }
 
 
